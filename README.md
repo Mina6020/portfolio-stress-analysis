@@ -1,5 +1,14 @@
 # Portfolio stress analysis
 
+## Visual analysis
+
+![Scenario analysis](scenario-chart.svg)
+
+Fictional 60/30/10 weights and scenario returns. See portfolio_risk.py for contributions and CSV inputs.
+
+[Calculation code](portfolio_risk.py)
+
+
 Compare weighted returns and asset contributions under supplied scenarios. Default holdings and returns are fictional.
 
 ## Run
